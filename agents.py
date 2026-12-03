@@ -42,6 +42,7 @@ This is required because vision models cannot reliably infer DPI from image
 content alone.
 """
 
+from __future__ import annotations
 import json
 import os
 from pathlib import Path

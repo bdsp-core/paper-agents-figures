@@ -29,6 +29,7 @@ Environment:
     JOURNAL_CONFIG_PATH (optional) — path to journal_config.json
 """
 
+from __future__ import annotations
 import argparse
 import base64
 import glob
